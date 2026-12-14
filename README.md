@@ -46,7 +46,7 @@ The dataset contains information about:
 7. Create charts and graphs.
 8. Generate business insights.
 
- Analysis Performed
+##Analysis Performed
 
 ### 1. Monthly Sales Analysis
 Analyzes total sales for each month to identify sales trends and seasonal patterns.
@@ -81,6 +81,4 @@ This analysis helps businesses:
 
  Conclusion
 This project demonstrates how Python can be used for real-world-style retail sales analysis. Using Pandas, NumPy, and Matplotlib, sales data is cleaned, analyzed, and visualized to generate meaningful business insights.
-**Domain:** Data Analytics
 
-**Level:** Beginner
